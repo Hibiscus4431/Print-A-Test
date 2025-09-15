@@ -1,0 +1,9 @@
+# Must have python installed to run this command.
+# To install the requirements, run the following command:
+# pip install -r requirements_fixed.txt
+
+supabase
+python-dotenv
+flask
+requests
+pyjwt
